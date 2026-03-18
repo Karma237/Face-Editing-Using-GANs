@@ -1,0 +1,23 @@
+# Git and IDE
+.git
+.gitignore
+.devcontainer
+*.md
+!requirements.txt
+
+# Python
+__pycache__
+*.py[cod]
+*.egg-info
+.venv
+venv
+env
+
+# Data (mount at runtime)
+data/output
+data/input/*
+!data/input/.gitkeep
+
+# Misc
+*.log
+.DS_Store

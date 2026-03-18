@@ -1,0 +1,29 @@
+# Face-Editing-by-GANs: requirements for HyperStyle + InterFaceGAN + StyleCLIP pipeline
+# Install: pip install -r requirements.txt
+# For CUDA: pip install torch torchvision (with matching CUDA version)
+
+# PyTorch (required for HyperStyle, StyleCLIP)
+torch==2.1.0
+torchvision==0.16.0
+
+# Core (run_pipeline, helpers, HyperStyle inference)
+numpy==1.26.4
+Pillow==12.1.1
+tqdm==4.65.0
+scipy==1.15.3
+opencv-python==4.13.0.92
+matplotlib==3.10.8
+
+# StyleCLIP (hair edits; uses OpenAI CLIP)
+clip==1.0
+ftfy==6.3.1
+regex==2026.2.28
+
+# HyperStyle external (StyleGAN2 CUDA ops)
+ninja==1.13.0
+
+# Model downloads (Google Drive; see scripts/download_models.py)
+gdown==5.2.1
+
+# Jupyter (for report.ipynb)
+jupyter==1.1.1

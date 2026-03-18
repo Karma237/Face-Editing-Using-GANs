@@ -1,0 +1,17 @@
+# HyperStyle (external repo)
+external/hyperstyle
+
+# PyTorch checkpoints
+*.pt
+
+# Python
+__pycache__
+*.py[cod]
+*.egg-info
+.venv
+venv
+env
+
+# Misc
+*.log
+.DS_Store
